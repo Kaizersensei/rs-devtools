@@ -1,0 +1,5 @@
+{
+  "name": "Construct 2 Project Inspector",
+  "description": "An advanced tool to upload and parse Construct 2 (.capx) project files. It allows game developers to extract and view detailed information such as flattened event sheets, a comprehensive list of object variables with their references, and the shaders/plugins used by each object, all without needing to open the original software.",
+  "requestFramePermissions": []
+}

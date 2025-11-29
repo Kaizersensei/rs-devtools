@@ -1,0 +1,5 @@
+{
+  "name": "Open Surge Studio",
+  "description": "A comprehensive web-based toolset for creating Sprites, Bricksets, and Parallax Background scripts for the Open Surge engine.",
+  "requestFramePermissions": []
+}
