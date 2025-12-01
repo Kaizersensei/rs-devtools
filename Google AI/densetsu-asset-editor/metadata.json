@@ -1,0 +1,5 @@
+{
+  "name": "Densetsu Asset Editor",
+  "description": "A specialized character animation editor converting OpenBOR-style sprite sheets and hitboxes into Godot 4 compatible .tscn scene files.",
+  "requestFramePermissions": []
+}
